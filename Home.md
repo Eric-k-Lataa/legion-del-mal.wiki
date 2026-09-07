@@ -4,4 +4,4 @@ Algún texto de relleno
 
 ## Subtitulo
 
-ir aqui para [el contacto] (https://github.com/Eric-k-Lataa/legion-del-mal/wiki/Contact)
+ir aqui para [el contacto](https://github.com/Eric-k-Lataa/legion-del-mal/wiki/Contact)
