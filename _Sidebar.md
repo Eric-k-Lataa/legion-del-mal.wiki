@@ -1,4 +1,5 @@
-## Home [- ir home](Home)
+## Home 
+- [ir home](Home)
 
 ## About
 
